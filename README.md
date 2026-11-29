@@ -132,6 +132,8 @@
 
 ### **Pas di Kuliah (Perguruan Tinggi) Universitas Harkat Negeri (UHN TEGAL) tahun 2026**: 
 
+<br>
+
 1. Sertifikat Kegiatan Library User Education Mahasiswa Baru
 
 2. Gemini Certified Student (K12) - By Google for Education
@@ -147,9 +149,9 @@
 <br>
 
 
-### **Pas di SMA (MAN):**
+### **Pas di SMA (MAN 2 KOTA SERANG):**
 
-
+<br>
 
 1. Piagam Penghargaan Medali Emas : <a href="https://www.instagram.com/p/DVNM7k6k1W8/">RSCI (Ramadhan Science Competition Indonesia)</a> Informatika 2025
 
