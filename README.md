@@ -134,9 +134,9 @@
 
 1. Sertifikat Kegiatan Library User Education Mahasiswa Baru
 
-2. Gemini Certified Student (K12) - By • Google for Education
+2. Gemini Certified Student (K12) - By Google for Education
 
-3. Serfifikat Apresiasi Merdeka Siber, Webinar : Breaking into CyberSecurity in the Era AI
+3. Serfifikat Apresiasi oleh Merdeka Siber, Webinar : Breaking into CyberSecurity in the Era AI
 
 4.  Sertifikat Peserta Pelatihan "Mendesain Pembelajaran Inovatif dengan AI di Gemini" (32 Jam Pelajaran) + Data nilai nya 
 
