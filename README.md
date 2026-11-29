@@ -122,7 +122,7 @@
 # 🎖️ Certificates and Award Charters / Sertifikat & Piagam Penghargaan
 
 <details>
-<summary><b>🏆 Expand Certificates & Awards / Buka Daftar Sertifikat (29 List)</b></summary>
+<summary><b>🏆 Expand Certificates & Awards / Buka Daftar Sertifikat (31 List)</b></summary>
 <br>
 
 ✅ **Cek Semua Sertifikat nya disini**: [KLIK Cek Semua Sertifikat nya disini](https://github.com/habibmuzakkipiliang/SERTIFIKAT_RESMI_LEGAL_DAN_BERIZIN)
@@ -130,15 +130,19 @@
 <br>
 
 
-### **Pas di Kuliah (Perguruan Tinggi)**: 
+### **Pas di Kuliah (Perguruan Tinggi) Universitas Harkat Negeri (UHN TEGAL) tahun 2026**: 
 
-1. Sertifikat Harkat Negeri Tegal 
+1. Sertifikat Kegiatan Library User Education Mahasiswa Baru
 
-2. Sertifikat Gemini AI Certified Student (Google for Education)
+2. Gemini Certified Student (K12) - By • Google for Education
 
 3. Serfifikat Apresiasi Merdeka Siber, Webinar : Breaking into CyberSecurity in the Era AI
 
-4. Sertifikat Gemini AI, menyelesaikan Pelatihan Mendesain Pembelajaran Inovatif dengan AI Gemini + Data nilai dan tugasnya
+4.  Sertifikat Peserta Pelatihan "Mendesain Pembelajaran Inovatif dengan AI di Gemini" (32 Jam Pelajaran) + Data nilai nya 
+
+5. Sertifikat Peserta Workshop Cyber Security: Exploring Web & API Security Through Penetration Testing in the AI Era – Informatics Vocational Festival (INVOFEST) 2026
+
+6. Sertifikat Peserta Workshop Artificial Intelligence: AI Customer Service Berbasis Knowledge Base – Informatics Vocational Festival (INVOFEST) 2026
 
 <br>
 
