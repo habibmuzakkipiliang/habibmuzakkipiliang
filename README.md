@@ -144,6 +144,8 @@
 
 6. Sertifikat Peserta Workshop Artificial Intelligence: AI Customer Service Berbasis Knowledge Base – Informatics Vocational Festival (INVOFEST) 2026
 
+7. Sertifikat Peserta Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2026 oleh Universitas Harkat Negeri Tegal
+
 <br>
 
 
