@@ -149,7 +149,7 @@
 <br>
 
 
-### **Pas di SMA (MAN 2 KOTA SERANG jurusan kelas 10 - 12 Agama) (tahun 2023 - 2026):**
+### **Pas di SMA (MAN 2 KOTA SERANG, jurusan kelas 10 - 12 Agama) (tahun 2023 - 2026):**
 
 1. Piagam Penghargaan Medali Emas : <a href="https://www.instagram.com/p/DVNM7k6k1W8/">RSCI (Ramadhan Science Competition Indonesia)</a> Informatika 2025
 
