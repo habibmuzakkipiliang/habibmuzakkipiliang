@@ -122,7 +122,7 @@
 # 🎖️ Certificates and Award Charters / Sertifikat & Piagam Penghargaan
 
 <details>
-<summary><b>🏆 Expand Certificates & Awards / Buka Daftar Sertifikat (32 List)</b></summary>
+<summary><b>🏆 Expand Certificates & Awards / Buka Daftar Sertifikat (33 List)</b></summary>
 <br>
 
 ✅ **Cek Semua Sertifikat nya disini**: [KLIK Cek Semua Sertifikat nya disini](https://github.com/habibmuzakkipiliang/SERTIFIKAT_RESMI_LEGAL_DAN_BERIZIN)
@@ -145,6 +145,8 @@
 6. Sertifikat Peserta Workshop Artificial Intelligence: AI Customer Service Berbasis Knowledge Base – Informatics Vocational Festival (INVOFEST) 2026
 
 7. Sertifikat Peserta Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2026 oleh Universitas Harkat Negeri Tegal
+
+8. Sertifikat Peserta Roadshow Inklusi Financial Trading Competition (FINTRAC) 2026 dengan tema "Empowering Young Minds Through Smart Trading (oleh Kolaborasi OJK, KP BEI Jawa Tengah 1, dan KSPM Universitas Harkat Negeri)
 
 <br>
 
