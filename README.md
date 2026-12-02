@@ -312,63 +312,65 @@
 <summary><b>🇺🇸 About Me (In English)</b></summary>
 <br>
 
-✅ **Full name (real name): Habib Muzakki**
+✅ **Full Name (Legal Name): Habib Muzakki**
 
 ✅ **Nickname: Habib**
 
 ✅ **Clan (Marga): Piliang**
 
-✅ **Harkat Negeri University of Tegal, Tegal City, Center Java**  
+✅ **Place of Birth: Bukittinggi, West Sumatra, Indonesia**
 
-✅ **D4 Vocational Informatics Engineering** 
+✅ **Current Residence: Serang City, Banten Province, Indonesia**
 
-✅ **1st-Semester Students (Freshmen) for the year 2026**
+✅ **University: Universitas Harkat Negeri Tegal, Tegal City, Central Java, Indonesia**
 
-✅ **I prefer hands-on coding practice over rigid, boring academic theory.**  
+✅ **Degree: D4 (Applied Bachelor’s) in Informatics Engineering**
 
-✅ **Able to control and use simple AI agentic coding tools**  
+✅ **Academic Status: 1st-Semester Student (Freshman), Class of 2026**
 
-✅ **Year of Birth : 2007 (Gen Z Core)**  
+✅ **Prefers hands-on, practical coding over rigid and tedious academic theory**
 
-✅ **Domicile (place of residence) : Serang City, Banten Province, Indonesia**  
+✅ **Proficient in operating and utilizing simple, user-friendly AI-driven coding tools**
 
-✅ **Alumnus of MAN 2 Serang City (Graduating in 2026)**  
+✅ **Year of Birth: 2007 (Core Gen Z)**
 
-✅ **Alumnus of the Religious Studies Stream (Grades 10–12) (Graduating in 2026)**  
+✅ **Alumnus of MAN 2 Serang City (Graduated in 2026)**<br>
 
-✅ **34th Cohort of ASCENDRIA MAN 2 Serang City (Graduating in 2026)**  
+✅ **Specialization: Religious Studies (Grades 10–12) (Graduated in 2026)**<br>
 
-✅ **OSN-S Informatics (2025) *Completed and passed***  
+✅ **Member of the 34th Cohort (ASCENDRIA) at MAN 2 Serang City (Graduated in 2026)**<br>
 
-✅ **OSN-K Informatics (2025) *Completed and only reached the city level***  
+✅ **OSN-S (Provincial Science Olympiad) in Informatics (2025) — *Completed and qualified***<br>
 
-✅ **Part of Generation Z (Gen Z Core)**  
+✅ **OSN-K (City/Regency Science Olympiad) in Informatics (2025) — *Completed (reached the city level)***<br>
 
-✅ **School status (2023–2026): From 2025 to 2026 (through the end of the schooling period, with official graduation on April 15, 2026), the student held the status of a "day student" (commuting from home)—a permitted arrangement—having previously resided in the boarding school at MAN 2 Kota Serang for two years (2023–2025)..**  
+✅ **Part of Generation Z (Core Gen Z)**
 
-✅ **Enjoys Computer Science and Social Studies**  
+✅ **Schooling Status (2023–2026): From 2025 until graduation (officially graduated on April 15, 2026), attended as a day student (commuting from home) rather than living in a boarding school (after having resided in one for the previous 2 years, starting in 2023)** - 2025) Residing in the dormitory of MAN 2 Kota Serang**.
 
-✅ **Native Minangkabau-Piliang**  
+✅ Enjoys the subjects of Informatics (Computer Science) and Social Studies (IPS)<br>
 
-✅ **Migrant from West Sumatra**  
+✅ Of Minangkabau-Piliang descent<br>
 
-✅ **Idol Enthusiast (Wota and Fans) JKT48**  
+✅ Migrant from West Sumatra<br>
 
-✅ **A Beginner from 0 Novelist (Novel Writer) on Wattpad**  
+✅ **Idol Enthusiast (Wota/Fan) of JKT48**<br>
 
-✅ **A Beginner from 0 Bloggers on Blogspot and Kompasiana**  
+✅ Aspiring novelist (starting from scratch) on Wattpad<br>
 
-✅ **A Beginner from 0 Bug Hunter (Bug Bounty) OWASP ZAP**  
+✅ Aspiring blogger (starting from scratch) on Blogspot and Kompasiana<br>
 
-✅ **Media and Fashion Committee (Event Documentation *Completed*)**  
-<br> ABG (Happy Boarding Arena) Event *Completed*  
-<br> MAN 2 Kota Serang – 2025  
+✅ Aspiring bug hunter (bug bounty) using OWASP ZAP<br>
 
-✅ **Aspiring Front End Developer**  
+✅ Media and Fashion Committee member (Event documentation – *Completed*)
+<br> ABG (Arena Boarding Gembira) event – ​​*Completed*
+<br> MAN 2 Kota Serang – 2025<br>
 
-✅ **Aspiring Full Stack Developer**  
+✅ **Aspiring Front-End Developer**<br>
 
-✅ **Aspiring Web Developer**  
+✅ **Aspiring Full-Stack Developer**<br>
+
+✅ **Aspiring Web Developer**<br>
 
 </details>
 
@@ -384,57 +386,59 @@
 
 ✅ **Marga : Piliang**
 
-✅ **Universitas Harkat Negeri Tegal, Kota Tegal, Jawa Tengah**  
+✅ **Kelahiran asli asal Kota Bukittinggi, Sumatra Barat, Indonesia**
 
-✅ **D4 Vokasi Teknik Informatika**  
+✅ **Domisili (tempat tinggal) : Kota Serang, Provinsi Banten, Indonesia**
+
+✅ **Universitas Harkat Negeri Tegal, Kota Tegal, Jawa Tengah, Indonesia**
+
+✅ **D4 Vokasi Teknik Informatika**
 
 ✅ **Mahasiswa Semester 1 (Mahasiswa Baru) tahun 2026**
 
-✅ **lebih suka praktek Coding secara aplikatif daripada teori akademisi kaku yang bosenin**  
+✅ **lebih suka praktek Coding secara aplikatif daripada teori akademisi kaku yang bosenin**
 
-✅ **Bisa mengendalikan dan menggunakan AI Agentic Coding Tools yang sederhana dan simpel**  
+✅ **Bisa mengendalikan dan menggunakan AI Agentic Coding Tools yang sederhana dan simpel**
 
-✅ **Tahun Lahir : 2007 (Gen Z Inti)**  
+✅ **Tahun Lahir : 2007 (Gen Z Inti)**
 
-✅ **Domisili (tempat tinggal) : Kota Serang, Provinsi Banten, Indonesia**  
+✅ **Alumni MAN 2 Kota Serang (Lulus di tahun 2026)**<br> 
 
-✅ **Alumni MAN 2 Kota Serang (Lulus di tahun 2026)**  
+✅ **Alumni Jurusan Agama (Dari Kelas 10 sampai kelas 12 Agama) (Lulus di tahun 2026)**<br> 
 
-✅ **Alumni Jurusan Agama (Dari Kelas 10 sampai kelas 12 Agama) (Lulus di tahun 2026)**  
+✅ **Angkatan ke-34 ASCENDRIA MAN 2 KOTA SERANG (Lulus di tahun 2026)**<br> 
 
-✅ **Angkatan ke-34 ASCENDRIA MAN 2 KOTA SERANG (Lulus di tahun 2026)**  
+✅ **OSN-S Informatika (2025) *Telah selesai dan lolos***<br> 
 
-✅ **OSN-S Informatika (2025) *Telah selesai dan lolos***  
+✅ **OSN-K Informatika (2025) *Telah Selesai dilaksanakan dan hanya sampai tingkat kota saja***<br> 
 
-✅ **OSN-K Informatika (2025) *Telah Selesai dilaksanakan dan hanya sampai tingkat kota saja***  
+✅ **Bagian dari Generasi Z (Gen Z Inti)**
 
-✅ **Bagian dari Generasi Z (Gen Z Inti)**  
+✅ **Status sekolah dulu (2023 - 2026) : saat di tahun 2025 hingga 2026 (akhir sekolah dan lulus sekolah resmi pada 15 april 2026) adalah sebagai Anak PP (pulang pergi) yang legal dari rumah, dan tidak lagi tinggal di boarding school (asrama) setelah 2 tahun (2023 - 2025) menetap di asrama MAN 2 KOTA SERANG**. 
 
-✅ **Status sekolah dulu (2023 - 2026) : saat di tahun 2025 hingga 2026 (akhir sekolah dan lulus sekolah resmi pada 15 april 2026) adalah sebagai Anak PP (pulang pergi) yang legal dari rumah, dan tidak lagi tinggal di boarding school (asrama) setelah 2 tahun (2023 - 2025) menetap di asrama MAN 2 KOTA SERANG**.  
+✅ Menyukai mapel Informatika (Komputer) dan IPS<br> 
 
-✅ **Menyukai mapel Informatika (Komputer) dan IPS**  
+✅ Orang Asli Minangkabau-Piliang<br> 
 
-✅ **Orang Asli Minangkabau-Piliang**  
+✅ Perantau dari Sumatra Barat<br> 
 
-✅ **Perantau dari Sumatra Barat**  
+✅ **Idol Enthusiast (Wota and Fans) JKT48**<br>
 
-✅ **Idol Enthusiast (Wota and Fans) JKT48**  
+✅ Seorang Pemula dari 0 Novelis (Penulis Novel) di Wattpad<br> 
 
-✅ **Seorang Pemula dari 0 Novelis (Penulis Novel) di Wattpad**  
+✅ Seorang Pemula dari 0 Blogger di Blogspot dan Kompasiana<br> 
 
-✅ **Seorang Pemula dari 0 Blogger di Blogspot dan Kompasiana**  
+✅ Seorang Pemula dari 0 Bug Hunter (Bug Bounty) OWASP ZAP<br>
 
-✅ **Seorang Pemula dari 0 Bug Hunter (Bug Bounty) OWASP ZAP**  
+✅ Panitia Media and Fashion (Dokumentasi Acara *Selesai dilaksanakan*
+<br> Acara ABG (Arena Boarding Gembira) *Selesai dilaksanakan*
+<br> MAN 2 Kota Serang – Tahun 2025<br> 
 
-✅ **Panitia Media and Fashion (Dokumentasi Acara *Selesai dilaksanakan*)**  
-<br> Acara ABG (Arena Boarding Gembira) *Selesai dilaksanakan*  
-<br> MAN 2 Kota Serang – Tahun 2025  
+✅ **Calon Front End Developer**<br> 
 
-✅ **Calon Front End Developer**  
+✅ **Calon Full Stack Developer**<br> 
 
-✅ **Calon Full Stack Developer**  
-
-✅ **Calon Web Developer**  
+✅ **Calon Web Developer**<br>
 
 </details>
 
