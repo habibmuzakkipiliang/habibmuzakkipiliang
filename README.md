@@ -140,13 +140,17 @@
 
 4.  Sertifikat Peserta Pelatihan "Mendesain Pembelajaran Inovatif dengan AI di Gemini" (32 Jam Pelajaran) + Data nilai nya 
 
-5. Sertifikat Peserta Workshop Cyber Security: Exploring Web & API Security Through Penetration Testing in the AI Era – Informatics Vocational Festival (INVOFEST) 2026
+5. Sertifikat Peserta Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2026 oleh Universitas Harkat Negeri Tegal
 
-6. Sertifikat Peserta Workshop Artificial Intelligence: AI Customer Service Berbasis Knowledge Base – Informatics Vocational Festival (INVOFEST) 2026
+6. Sertifikat Peserta Roadshow Inklusi Financial Trading Competition (FINTRAC) 2026 dengan tema "Empowering Young Minds Through Smart Trading (oleh Kolaborasi OJK, KP BEI Jawa Tengah 1, dan KSPM Universitas Harkat Negeri)
 
-7. Sertifikat Peserta Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) 2026 oleh Universitas Harkat Negeri Tegal
+7. Sertifikat Peserta Workshop Artificial Intelligence: AI Customer Service Berbasis Knowledge Base – Informatics Vocational Festival (INVOFEST) 2026
 
-8. Sertifikat Peserta Roadshow Inklusi Financial Trading Competition (FINTRAC) 2026 dengan tema "Empowering Young Minds Through Smart Trading (oleh Kolaborasi OJK, KP BEI Jawa Tengah 1, dan KSPM Universitas Harkat Negeri)
+8. Sertifikat Peserta Workshop Cyber Security: Exploring Web & API Security Through Penetration Testing in the AI Era – Informatics Vocational Festival (INVOFEST) 2026
+
+9. Sertifikat IT TALKSHOW: BEYOND THE JOURNEY: MASTERING EFFICIENCY IN AI ASSISTED DEVELOPMENT DAN BEYOND THE JOURNEY: STORIES, CHALLENGES, AND BREAKTHROUGHS (Informatics Vocational Festival 2026) (INVOFEST)
+
+10. Sertifikat IT SEMINAR NASIONAL: BEYOND THE CLASSROOM: BUILDING INTELLIGENT AGENTS WITH ADK AND PRACTICAL SKILLS FOR TOMORROW'S TECH LANDSCAPE (Informatics Vocational Festival 2026) (INVOFEST)
 
 <br>
 
