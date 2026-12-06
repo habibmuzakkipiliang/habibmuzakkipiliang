@@ -27,7 +27,7 @@
 <summary><b>🚀 Expand Main Projects / Buka Proyek Utama (17 Links)</b></summary>
 <br>
 
-- **Jejak 6 Agama di Nusantara: Dari Kapal Dagang, Kitab Suci, Hingga Rumah Bersama Bernama Indonesia**: [KLIK Jejak 6 Agama di Nusantara: Dari Kapal Dagang, Kitab Suci, Hingga Rumah Bersama Bernama Indonesia](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
+- **Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu**: [KLIK Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
 
 - **Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)**: [Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)](https://website-portfolio-dan-lily-jkt48.vercel.app/)
 
