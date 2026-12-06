@@ -237,15 +237,20 @@
 
 # **🤖 AI Agentic Driven IDE Coding Tools (for Future and Now, and now focus foundation coding):**
 
-![Trae AI](https://img.shields.io/badge/Trae%20AI-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
+<!-- 1. Trae AI IDE (ikon resmi Simple Icons: trae, warna emerald khas Trae) -->
+[https://img.shields.io/badge/Trae%20AI%20IDE-10B981.svg?style=for-the-badge&logo=trae&logoColor=white]
 
-![Antigravity AI](https://img.shields.io/badge/Antigravity%20AI-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
+<!-- 2. Antigravity AI IDE (Google Blue #4285F4, ikon terdekat: googlegemini) -->
+[https://img.shields.io/badge/Antigravity%20AI%20IDE-4285F4.svg?style=for-the-badge&logo=googlegemini&logoColor=white]
 
-![Qoder AI](https://img.shields.io/badge/Qoder%20AI-80C776.svg?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+<!-- 3. Qoder AI (warna hijau khas Qoder #16A34A, tanpa slug resmi di Simple Icons) -->
+[https://img.shields.io/badge/Qoder%20AI-16A34A.svg?style=for-the-badge&logo=alibabacloud&logoColor=white]
 
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-121011?style=for-the-badge&logo=githubcopilot&logoColor=white)
+<!-- 4. GitHub Copilot (ikon resmi Simple Icons: githubcopilot, warna hitam resmi GitHub) -->
+[https://img.shields.io/badge/GitHub%20Copilot-000000.svg?style=for-the-badge&logo=githubcopilot&logoColor=white]
 
-![Built with Kilo Code](https://img.shields.io/badge/Built_with-Kilo_Code-FFDC03?style=for-the-badge&labelColor=0A0A0A&logo=visualstudiocode&logoColor=FFDC03)
+<!-- 5. Kilo Code AI (warna kuning resmi Brandfetch Kilo Code #FFDC03) -->
+[https://img.shields.io/badge/Kilo%20Code%20AI-FFDC03.svg?style=for-the-badge&logo=visualstudiocode&logoColor=0A0A0A]
 
 ---
 <br>
