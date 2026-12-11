@@ -324,6 +324,8 @@
 
 ✅ **Nickname: Habib**
 
+✅ **A migrant originally from Minangkabau, West Sumatra**
+
 ✅ **Clan (Marga): Piliang**
 
 ✅ **Place of Birth: Bukittinggi, West Sumatra, Indonesia**
@@ -391,6 +393,8 @@
 ✅ **Nama lengkap (nama asli) : Habib Muzakki**
 
 ✅ **Nama panggilan : Habib**
+
+✅ **Perantau asli Minangkabau, Sumatra Barat**
 
 ✅ **Marga : Piliang**
 
