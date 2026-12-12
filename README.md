@@ -10,6 +10,11 @@
 ---
 <br>
 
+<img src="https://komarev.com/ghpvc/?username=habibmuzakkipiliang&style=for-the-badge&color=0A84FF" alt="Profile Views" />
+
+---
+<br>
+
 <span style="font-size: 25px;">
 
 # **🌐 Dual-Language Profile (English & Bahasa Indonesia)**
