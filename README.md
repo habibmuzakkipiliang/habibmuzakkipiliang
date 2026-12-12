@@ -5,7 +5,7 @@
 ---
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=350&pause=1000&width=9000&height=900&lines=%F0%9F%92%BB+Aspiring+Web+Development+%26+Bug+Hunter;%F0%9F%8E%93+D4+Vokasi+Teknik+Informatika;%F0%9F%A4%96+AI+Agentic+IDE+Coding;%F0%9F%92%BB+Tech+Enthusiast++;%F0%9F%9A%80+Gen+Z+Core+%28Inti%29;%F0%9F%93%9C+History+Enthusiast+;%F0%9F%8E%AD+JKT48+Idol+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=370&pause=1000&width=9000&height=900&lines=%F0%9F%92%BB+Aspiring+Web+Development+%26+Bug+Bounty;%F0%9F%8E%93+D4+Vokasi+Teknik+Informatika;%F0%9F%A4%96+AI+Agentic+IDE+Coding;%F0%9F%92%BB+Tech+Enthusiast++;%F0%9F%9A%80+Gen+Z+Core+%28Inti%29;%F0%9F%93%9C+History+Enthusiast+;%F0%9F%8E%AD+JKT48+Idol+Enthusiast)](https://git.io/typing-svg)
 
 ---
 <br>
