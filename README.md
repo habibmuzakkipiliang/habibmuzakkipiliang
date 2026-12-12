@@ -237,15 +237,15 @@
 
 # **🤖 AI Agentic Driven IDE Coding Tools (for Future and Now, and now focus foundation coding):**
 
-![Trae AI](https://img.shields.io/badge/Trae%20AI-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
+![Trae AI IDE](https://img.shields.io/badge/Trae%20AI%20IDE-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
 
-![Antigravity AI](https://img.shields.io/badge/Antigravity%20AI-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Antigravity AI IDE](https://img.shields.io/badge/Antigravity%20AI%20IDE-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-![Qoder AI](https://img.shields.io/badge/Qoder%20AI-80C776.svg?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+![Qoder AI IDE](https://img.shields.io/badge/Qoder%20AI%20IDE-80C776.svg?style=for-the-badge&logo=visualstudiocode&logoColor=black)
 
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-121011?style=for-the-badge&logo=githubcopilot&logoColor=white)
 
-![Built with Kilo Code](https://img.shields.io/badge/Built_with-Kilo_Code-FFDC03?style=for-the-badge&labelColor=0A0A0A&logo=visualstudiocode&logoColor=FFDC03)
+![Kilo Code](https://img.shields.io/badge/Kilo_Code-FFDC03?style=for-the-badge&labelColor=0A0A0A&logo=visualstudiocode&logoColor=FFDC03)
 
 ---
 <br>
