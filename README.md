@@ -235,7 +235,7 @@
 ---
 <br>
 
-# **🤖 AI Agentic Driven IDE Coding Tools (for Future and Now, and now focus foundation coding):**
+# **🤖 AI Agentic IDE Coding (for Future and Now, and now focus foundation coding):**
 
 ![Trae AI IDE](https://img.shields.io/badge/Trae%20AI%20IDE-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
 
