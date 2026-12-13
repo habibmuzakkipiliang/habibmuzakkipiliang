@@ -919,39 +919,19 @@ Satu blog, satu profil Wattpad, enam cerita.
 
 <br>
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=habibmuzakkipiliang&theme=nord&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=habibmuzakkipiliang&theme=nord&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=habibmuzakkipiliang&theme=nord&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=habibmuzakkipiliang&theme=nord&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=habibmuzakkipiliang&limit=5&theme=nord&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=habibmuzakkipiliang&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <br><br>
+  <img src="https://streak-stats.demolab.com/?user=habibmuzakkipiliang&theme=dark&hide_border=false" alt="GitHub Streak" />
+  <br><br>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=habibmuzakkipiliang&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <br><br>
+  <img src="https://github-profile-trophy.vercel.app/?username=habibmuzakkipiliang&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <br><br>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
+  <br><br>
+  <img src="https://github-contributor-stats.vercel.app/api?username=habibmuzakkipiliang&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repo" />
+</div>
 
 <br>
 
