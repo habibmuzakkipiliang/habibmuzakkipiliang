@@ -45,6 +45,88 @@
 ---
 <br>
 
+# 💻 Tech Stack & Tools / Teknologi & Peralatan
+
+# **Languages / Bahasa Pemrograman:**
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
+![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+---
+<br>
+
+# **🤖 AI Agentic IDE Coding (for Future and Now, and now focus foundation coding):**
+
+![Trae AI IDE](https://img.shields.io/badge/Trae%20AI%20IDE-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
+
+![Antigravity AI IDE](https://img.shields.io/badge/Antigravity%20AI%20IDE-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
+
+![Cursor Grok AI IDE](https://img.shields.io/badge/Cursor%20Grok%20AI%20IDE-000000.svg?style=for-the-badge&logo=cursor&logoColor=white)
+
+![Qoder AI IDE](https://img.shields.io/badge/Qoder%20AI%20IDE-80C776.svg?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-121011?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+![Kilo Code](https://img.shields.io/badge/Kilo_Code-FFDC03?style=for-the-badge&labelColor=0A0A0A&logo=visualstudiocode&logoColor=FFDC03)
+
+---
+<br>
+
+# **Cyber Security & Bug Hunting or Bug Bounty (OWASP ZAP):**
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
+
+---
+<br>
+
+# **Development Tools & Platforms:**
+![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+
+![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)
+
+![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white)
+
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7.svg?style=for-the-badge&logo=Netlify&logoColor=white)
+
+![Github Pages](https://img.shields.io/badge/GitHub%20Pages-222222.svg?style=for-the-badge&logo=GitHub-Pages&logoColor=white)
+
+![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-458CF5.svg?style=for-the-badge&logo=Google-Search-Console&logoColor=white)
+
+---
+<br>
+
+# 🌐 Connect With Me / Media Sosial
+
+[![GitHub Followers 1](https://img.shields.io/github/followers/habibmuzakkipiliang?style=for-the-badge&logo=github&color=181717)](https://github.com/habibmuzakkipiliang)
+
+[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=habibmuzakki03@gmail.com)
+
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/habib_muzakki12)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habib-muzakki-piliang/) 
+
+[![Instagram](https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/habib_muzakki_piliang) 
+
+[![TikTok](https://img.shields.io/badge/TikTok-000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@habib_muzakki_piliang22)
+
+[![Youtube](https://img.shields.io/badge/YouTube-FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@habib_muzakki_piliang)
+
+[![Wattpad](https://img.shields.io/badge/Wattpad-FF500A.svg?style=for-the-badge&logo=Wattpad&logoColor=white)](https://www.wattpad.com/user/habib_muzakki)
+
+[![Linktree](https://img.shields.io/badge/Linktree-43E55E.svg?style=for-the-badge&logo=Linktree&logoColor=white)](https://linktr.ee/habib_muzakki_piliang)
+
+---
+<br>
 
 # 👨🏻‍💻 My Main Project Portfolio / Portofolio Proyek Utama
 
@@ -235,89 +317,6 @@
 25. Sertifikat completing Module 1: Developing Ideas and Designing Competition Titles with AI – Ethics and Best Practices on November 22, 2024, By Cakapriset
 
 </details>
-
----
-<br>
-
-# 💻 Tech Stack & Tools / Teknologi & Peralatan
-
-# **Languages / Bahasa Pemrograman:**
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
-
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
-![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
-
----
-<br>
-
-# **🤖 AI Agentic IDE Coding (for Future and Now, and now focus foundation coding):**
-
-![Trae AI IDE](https://img.shields.io/badge/Trae%20AI%20IDE-32F08C.svg?style=for-the-badge&logo=trae&logoColor=black)
-
-![Antigravity AI IDE](https://img.shields.io/badge/Antigravity%20AI%20IDE-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
-
-![Cursor Grok AI IDE](https://img.shields.io/badge/Cursor%20Grok%20AI%20IDE-000000.svg?style=for-the-badge&logo=cursor&logoColor=white)
-
-![Qoder AI IDE](https://img.shields.io/badge/Qoder%20AI%20IDE-80C776.svg?style=for-the-badge&logo=visualstudiocode&logoColor=black)
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-121011?style=for-the-badge&logo=githubcopilot&logoColor=white)
-
-![Kilo Code](https://img.shields.io/badge/Kilo_Code-FFDC03?style=for-the-badge&labelColor=0A0A0A&logo=visualstudiocode&logoColor=FFDC03)
-
----
-<br>
-
-# **Cyber Security & Bug Hunting or Bug Bounty (OWASP ZAP):**
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
-
----
-<br>
-
-# **Development Tools & Platforms:**
-![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
-![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)
-
-![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white)
-
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7.svg?style=for-the-badge&logo=Netlify&logoColor=white)
-
-![Github Pages](https://img.shields.io/badge/GitHub%20Pages-222222.svg?style=for-the-badge&logo=GitHub-Pages&logoColor=white)
-
-![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-458CF5.svg?style=for-the-badge&logo=Google-Search-Console&logoColor=white)
-
----
-<br>
-
-# 🌐 Connect With Me / Media Sosial
-
-[![GitHub Followers 1](https://img.shields.io/github/followers/habibmuzakkipiliang?style=for-the-badge&logo=github&color=181717)](https://github.com/habibmuzakkipiliang)
-
-[![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=habibmuzakki03@gmail.com)
-
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/habib_muzakki12)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habib-muzakki-piliang/) 
-
-[![Instagram](https://img.shields.io/badge/Instagram-FF0069.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/habib_muzakki_piliang) 
-
-[![TikTok](https://img.shields.io/badge/TikTok-000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://tiktok.com/@habib_muzakki_piliang22)
-
-[![Youtube](https://img.shields.io/badge/YouTube-FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://www.youtube.com/@habib_muzakki_piliang)
-
-[![Wattpad](https://img.shields.io/badge/Wattpad-FF500A.svg?style=for-the-badge&logo=Wattpad&logoColor=white)](https://www.wattpad.com/user/habib_muzakki)
-
-[![Linktree](https://img.shields.io/badge/Linktree-43E55E.svg?style=for-the-badge&logo=Linktree&logoColor=white)](https://linktr.ee/habib_muzakki_piliang)
 
 ---
 <br>
