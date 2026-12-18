@@ -12,6 +12,8 @@
 
 <img src="https://komarev.com/ghpvc/?username=habibmuzakkipiliang&style=for-the-badge&color=0A84FF" alt="Profile Views" />
 
+[![GitHub Followers 1](https://img.shields.io/github/followers/habibmuzakkipiliang?style=for-the-badge&logo=github&color=181717)](https://github.com/habibmuzakkipiliang)
+
 ---
 <br>
 
@@ -106,8 +108,6 @@
 <br>
 
 # 🌐 Connect With Me / Media Sosial
-
-[![GitHub Followers 1](https://img.shields.io/github/followers/habibmuzakkipiliang?style=for-the-badge&logo=github&color=181717)](https://github.com/habibmuzakkipiliang)
 
 [![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=habibmuzakki03@gmail.com)
 
