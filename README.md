@@ -386,6 +386,16 @@
 <br> ABG (Arena Boarding Gembira) event – ​​*Completed*
 <br> MAN 2 Kota Serang – 2025<br>
 
+<br> - Committee Experience: MASTASA (Student Orientation Period) (2024–2025) and ABG (Arena Boarding Gembira/Joyful Boarding Arena) (2024–2025) at MAN 2 Kota Serang:<br>
+
+<br> - Logistics Committee Member and Folksong (Choir) Participant for Arena Boarding Gembira 2024<br>
+
+<br> - Media and Fashion Committee Member (Event Documentation and Dress Code Selection) for Arena Boarding Gembira 2025<br>
+
+<br> - Documentation Committee Member for MASTASA 2024<br>
+
+<br> - Documentation Committee Member for MASTASA 2025<br>
+
 ✅ **Aspiring Front-End Developer**<br>
 
 ✅ **Aspiring Full-Stack Developer**<br>
@@ -452,9 +462,19 @@
 
 ✅ Seorang Pemula dari 0 Bug Hunter (Bug Bounty) OWASP ZAP<br>
 
-✅ Panitia Media and Fashion (Dokumentasi Acara *Selesai dilaksanakan*
+✅ **Panitia Media and Fashion (Dokumentasi Acara *Selesai dilaksanakan**
 <br> Acara ABG (Arena Boarding Gembira) *Selesai dilaksanakan*
-<br> MAN 2 Kota Serang – Tahun 2025<br> 
+<br> MAN 2 Kota Serang – Tahun 2025<br>
+
+<br> - pengalaman Panitia : MASTASA (Masa Ta'aruf Santri) (2024 - 2025) dan Acara ABG (Arena Boarding Gembira) 2024 - 2025 MAN 2 KOTA SERANG:<br> 
+
+<br> - Panitia Logistik dan Peserta Folksong (Padus) Arena Boarding Gembira tahun 2024<br> 
+
+<br> - Panitia Media and Fashion (Dokumenter Acara dan Penentuan Dresscode) Acara Arena Boarding Gembira tahun 2025<br> 
+
+<br> - Panitia Kesdok (Dokumenter Acara), MASTASA tahun 2024<br> 
+
+<br> - Panitia Kesdok (Dokumenter Acara), MASTASA tahun 2025<br> 
 
 ✅ **Calon Front End Developer**<br> 
 
