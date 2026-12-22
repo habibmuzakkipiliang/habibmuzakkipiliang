@@ -263,6 +263,8 @@
 
 10. Sertifikat IT SEMINAR NASIONAL: BEYOND THE CLASSROOM: BUILDING INTELLIGENT AGENTS WITH ADK AND PRACTICAL SKILLS FOR TOMORROW'S TECH LANDSCAPE (Informatics Vocational Festival 2026) (INVOFEST)
 
+11. Sertifikat Public Lecture Series dan Workshop: “Designing Solutions for Sustainable and Responsible Consumption" pemateri oleh : Prof. Richa Agrawal (IT Madras (Indian Institute of Technology Madras), India), dalam Acara Inforsary (Informatics Anniversary) Desember tahun 2027,  edisi ke-14 (Inforsary 14th UHN Tegal 2026), tahun berdiri nya prodi D4 Vokasi Teknik Informatika sejak tahun 2012 di UHN TEGAL (EKS POLITEKNIK HARAPAN BERSAMA)
+
 <br>
 
 
