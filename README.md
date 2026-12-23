@@ -131,14 +131,16 @@
 # 👨🏻‍💻 My Main Project Portfolio / Portofolio Proyek Utama
 
 <details>
-<summary><b>🚀 Expand Main Projects / Buka Proyek Utama (19 Links)</b></summary>
+<summary><b>🚀 Expand Main Projects / Buka Proyek Utama (20 Links)</b></summary>
 <br>
 
 - **Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu**: [KLIK Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
 
 - **Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48**: [KLIK Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48](https://website-portofolio-gracie-jkt48.vercel.app/)
 
-- **Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love** [KLIK Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love](https://website-portofolio-fritzy-jkt48.vercel.app/)
+- **Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion**: [KLIK Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion](https://website-portofolio-aralie-jkt48.vercel.app/)
+
+- **Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love**: [KLIK Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love](https://website-portofolio-fritzy-jkt48.vercel.app/)
 
 - **Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)**: [Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)](https://website-portfolio-dan-lily-jkt48.vercel.app/)
 
