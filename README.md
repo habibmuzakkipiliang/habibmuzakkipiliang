@@ -143,6 +143,8 @@
 
 - **Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love**: [KLIK Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love](https://website-portofolio-fritzy-jkt48.vercel.app/)
 
+- **Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love**: [KLIK Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love](https://website-portofolio-michie-jkt48.vercel.app/)
+
 - **Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)**: [Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)](https://website-portfolio-dan-lily-jkt48.vercel.app/)
 
 - **Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026**: [KLIK Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026](https://website-portofolio-jkt48-oshi-wota.netlify.app/)
