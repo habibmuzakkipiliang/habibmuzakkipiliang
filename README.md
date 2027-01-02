@@ -783,43 +783,43 @@
 
 5\. Fritzy JKT48 (MAIN / UTAMA)
 
-6\. Lana JKT48 (MAIN / UTAMA)
+6\. Mikaela JKT48 (Mikaela Kusjanto) (MAIN / UTAMA) 
 
-7\. Erine JKT48 (MAIN / UTAMA)
+7\. Lana JKT48 (MAIN / UTAMA)
 
-8\. Delynn JKT48 (MAIN / UTAMA)
+8\. Erine JKT48 (MAIN / UTAMA)
 
-9\. Oline JKT48 (MAIN / UTAMA)
+9\. Delynn JKT48 (MAIN / UTAMA)
 
-10\. Nayla JKT48 atau Nayla Suji (MAIN / UTAMA)
+10\. Oline JKT48 (MAIN / UTAMA)
 
-11\. Freya JKT48 
+11\. Nayla JKT48 atau Nayla Suji (MAIN / UTAMA)
 
-12\. Christy JKT48
+12\. Freya JKT48 
 
-13\. Kathrina (Atin) JKT48
+13\. Christy JKT48
 
-14\. Anindya JKT48 
+14\. Kathrina (Atin) JKT48
 
-15\. Trisha JKT48
+15\. Anindya JKT48 
 
-16\. Olla JKT48
+16\. Trisha JKT48
 
-17\. Jessi JKT48
+17\. Olla JKT48
 
-18\. Fiony JKT48
+18\. Jessi JKT48
 
-19\. Muthe JKT48
+19\. Fiony JKT48
 
-20\. Marsha JKT48
+20\. Muthe JKT48
 
-21\. Eli JKT48
+21\. Marsha JKT48
 
-22\. Celine Ex JKT48 
+22\. Eli JKT48
 
-23\. Jemima JKT48 (Jemima Evodie Mayra Lijaya)
+23\. Celine Ex JKT48 
 
-24\. Mikaela JKT48 (Mikaela Kusjanto)
+24\. Jemima JKT48 (Jemima Evodie Mayra Lijaya) 
 
 25\. Ekin JKT48 (Jacqueline Immanuela Jonathan)
 
