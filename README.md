@@ -791,31 +791,31 @@
 
 9\. Delynn JKT48 (MAIN / UTAMA)
 
-10\. Oline JKT48 (MAIN / UTAMA)
+10\. Nayla JKT48 atau Nayla Suji (MAIN / UTAMA)
 
-11\. Nayla JKT48 atau Nayla Suji (MAIN / UTAMA)
+11\. Freya JKT48 
 
-12\. Freya JKT48 
+12\. Christy JKT48
 
-13\. Christy JKT48
+13\. Kathrina (Atin) JKT48
 
-14\. Kathrina (Atin) JKT48
+14\. Anindya JKT48 
 
-15\. Anindya JKT48 
+15\. Trisha JKT48
 
-16\. Trisha JKT48
+16\. Olla JKT48
 
-17\. Olla JKT48
+17\. Jessi JKT48
 
-18\. Jessi JKT48
+18\. Fiony JKT48
 
-19\. Fiony JKT48
+19\. Muthe JKT48
 
-20\. Muthe JKT48
+20\. Marsha JKT48
 
-21\. Marsha JKT48
+21\. Eli JKT48
 
-22\. Eli JKT48
+22\. Oline JKT48 (MAIN / UTAMA)
 
 23\. Celine Ex JKT48 
 
