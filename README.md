@@ -141,15 +141,15 @@
 
 - **Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love**: [KLIK Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love](https://website-portofolio-michie-jkt48.vercel.app/)
 
+- **Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026**: [KLIK Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026](https://website-portofolio-jkt48-oshi-wota.netlify.app/)
+
+- **Habib Muzakki Piliang | Portofolio Front-End JKT48 Wota, Fans, Oshi**: [Habib Muzakki Piliang | Portofolio Front-End JKT48 Wota, Fans, Oshi](https://website-portofolio-fans-jkt48.netlify.app/)
+
 - **Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)**: [KLIK Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)](https://website-portofolio-sejarah-tiga-negara-china-tiongkok.vercel.app/)
 
 - **Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu**: [KLIK Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
 
 - **Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)**: [Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)](https://website-portfolio-dan-lily-jkt48.vercel.app/)
-
-- **Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026**: [KLIK Habib Muzakki Piliang | Portofolio Fans JKT48 & Sejarah JKT48 2011-2026](https://website-portofolio-jkt48-oshi-wota.netlify.app/)
-
-- **Habib Muzakki Piliang | Portofolio Front-End JKT48 Wota, Fans, Oshi**: [Habib Muzakki Piliang | Portofolio Front-End JKT48 Wota, Fans, Oshi](https://website-portofolio-fans-jkt48.netlify.app/)
 
 - **Website Awal (Portfolio)**: [Klik Habib Muzakki Piliang | Portofolio Digital & Web Developer](https://habibmuzakkipiliang.github.io/website_portofolio_awal/)
 
