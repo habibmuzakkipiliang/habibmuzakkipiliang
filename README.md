@@ -135,9 +135,9 @@
 
 - **Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48**: [KLIK Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48](https://website-portofolio-gracie-jkt48.vercel.app/)
 
-- **Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion**: [KLIK Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion](https://website-portofolio-aralie-jkt48.vercel.app/)
-
 - **Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love**: [KLIK Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love](https://website-portofolio-fritzy-jkt48.vercel.app/)
+
+- **Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion**: [KLIK Aralie JKT48 — Abigail Rachel Lie | Profil, Biodata Lengkap & Portofolio Resmi Team Passion](https://website-portofolio-aralie-jkt48.vercel.app/)
 
 - **Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love**: [KLIK Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love](https://website-portofolio-michie-jkt48.vercel.app/)
 
