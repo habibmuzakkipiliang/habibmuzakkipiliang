@@ -130,12 +130,8 @@
 # 👨🏻‍💻 My Main Project Portfolio / Portofolio Proyek Utama
 
 <details>
-<summary><b>🚀 Expand Main Projects / Buka Proyek Utama (21 Links)</b></summary>
+<summary><b>🚀 Expand Main Projects / Buka Proyek Utama (22 Links)</b></summary>
 <br>
-
-- **Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)**: [KLIK Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)](https://website-portofolio-sejarah-tiga-negara-china-tiongkok.vercel.app/)
-
-- **Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu**: [KLIK Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
 
 - **Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48**: [KLIK Gracie JKT48 — Grace Octaviani Tanujaya | Portfolio Resmi Wota JKT48](https://website-portofolio-gracie-jkt48.vercel.app/)
 
@@ -144,6 +140,10 @@
 - **Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love**: [KLIK Fritzy JKT48 — Fritzy Rosmerian | Portofolio Resmi, Biodata Lengkap &amp; Profil Team Love](https://website-portofolio-fritzy-jkt48.vercel.app/)
 
 - **Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love**: [KLIK Michie JKT48 (Michelle Alexandra) — Profil, Biodata Lengkap & Portofolio Resmi Team Love](https://website-portofolio-michie-jkt48.vercel.app/)
+
+- **Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)**: [KLIK Website Portofolio + Samkok — Sejarah Zaman Tiga Negara & Dynasty Warriors (Lengkap)](https://website-portofolio-sejarah-tiga-negara-china-tiongkok.vercel.app/)
+
+- **Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu**: [KLIK Website Portofolio + Jejak 6 Agama di Nusantara — Sejarah Lengkap Islam, Protestan, Katolik, Hindu, Buddha & Khonghucu](https://sejarah-kedatangan-6-agama-indonesia.vercel.app/)
 
 - **Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)**: [Penghormatan untuk Lily JKT48 (Hillary Abigail Mantiri) Member 1000 Wajah, Soft-Spoken Gamer, & Kenangan Indah di JKT48 (pengumuman segera grad dari jkt48 : 26 November 2026)](https://website-portfolio-dan-lily-jkt48.vercel.app/)
 
